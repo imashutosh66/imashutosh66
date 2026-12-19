@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="348" viewBox="0 0 1080 348">
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#0c242a"/><stop offset=".62" stop-color="#101822"/><stop offset="1" stop-color="#111622"/></linearGradient><linearGradient id="ink" x2=".35" y2="1"><stop stop-color="#b0ffe0"/><stop offset="1" stop-color="#56bad4"/></linearGradient><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.1" fill="#609caa" opacity=".27"/></pattern></defs>
+<rect width="1080" height="348" rx="20" fill="url(#bg)"/>
+<rect x="28" y="27" width="300" height="294" fill="url(#dots)"/>
+<g stroke="#75d7c2" stroke-width="2" fill="none"><path d="M52 82V54H80M277 54H305V82M52 266V294H80M277 294H305V266" opacity=".65"/></g>
+<path fill="url(#ink)" d="M69 246L139 102H170L238 246H201L154 144L106 246ZM136 221L150 191H163L177 221ZM184 102H289V132H258V246H246L225 201V132H198Z"/>
+<g font-family="Consolas, Liberation Mono, monospace" font-size="19"><text x="372" y="79" fill="#8deace">$ whoami</text><text x="1026" y="79" text-anchor="end" fill="#a5b7c9">@imashutosh66</text></g>
+<text x="368" y="157" font-family="Arial,Helvetica,sans-serif" font-size="66" letter-spacing="-2" font-weight="700" fill="#f5f8ff">Ashutosh Tiwari</text>
+<text x="372" y="205" font-family="Arial,Helvetica,sans-serif" font-size="27" fill="#bfd0de">CEO at ForexCitySignal · Product Builder</text>
+<path d="M372 240H1026" stroke="#34434e"/>
+<text x="372" y="285" font-family="Consolas,Liberation Mono,monospace" font-size="20" fill="#89e2cf">SaaS  /  Fintech  /  Workflow automation</text>
+</svg>
