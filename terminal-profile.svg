@@ -6,7 +6,7 @@
 <g><circle cx="27" cy="26" r="6" fill="#e6a168"/><circle cx="48" cy="26" r="6" fill="#e5ca78"/><circle cx="69" cy="26" r="6" fill="#67c3a5"/></g>
 <g font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="18" fill="#99adc1">
 <text x="105" y="32">imashutosh66 / profile.terminal</text>
-<text x="1080" y="32" text-anchor="end" fill="#70d5be">● ONLINE</text>
+<text x="1080" y="32" text-anchor="end" fill="#70d5be">● PUBLIC PROFILE</text>
 </g>
 <path d="M365 77v310" stroke="#344354" stroke-dasharray="3 7"/>
 <g font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="19" xml:space="preserve" fill="#75d5bf">
@@ -38,6 +38,6 @@
 <text x="396" y="299" font-size="18" fill="#75d5bf">PUBLIC REPOS</text><text x="554" y="299" font-size="19" fill="#d9e6f4">: 1  ·  as of 19 Dec 2026</text>
 <text x="396" y="328" font-size="18" fill="#75d5bf">ACTIVITY</text><text x="554" y="328" font-size="19" fill="#d9e6f4">: Private counts anonymized</text>
 <text x="396" y="384" font-size="18" fill="#86a4c2">$</text><text x="420" y="384" font-size="18" fill="#afd5e8">build useful digital products</text>
-<rect x="729" y="369" width="10" height="18" fill="#75d5bf" rx="1"/>
+<rect x="746" y="369" width="10" height="18" fill="#75d5bf" rx="1"/>
 </g>
 </svg>
