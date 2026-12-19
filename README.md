@@ -12,7 +12,11 @@ I build tools for tasks people repeat every day, from logging paper trades to wr
 
 ### Tools & integrations
 
-`GitHub`  `Wix Headless`  `Telegram API`  `TradingView`
+![GitHub](https://img.shields.io/badge/GitHub-152433?style=for-the-badge&logo=github&logoColor=FFFFFF) ![Wix Headless](https://img.shields.io/badge/Wix_Headless-152433?style=for-the-badge&logo=wix&logoColor=FAD968) ![Telegram API](https://img.shields.io/badge/Telegram_API-152433?style=for-the-badge&logo=telegram&logoColor=55C8FF) ![TradingView](https://img.shields.io/badge/TradingView-152433?style=for-the-badge&logo=tradingview&logoColor=91ABFF)
+
+### GitHub stats
+
+![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimashutosh66&query=%24.public_repos&label=Public%20repos&style=for-the-badge&labelColor=152433&color=80DFCD&cacheSeconds=3600) ![Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimashutosh66&query=%24.followers&label=Followers&style=for-the-badge&labelColor=152433&color=80DFCD&cacheSeconds=3600) ![Following](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fimashutosh66&query=%24.following&label=Following&style=for-the-badge&labelColor=152433&color=80DFCD&cacheSeconds=3600)
 
 ---
 
