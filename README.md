@@ -1,10 +1,6 @@
 <div align="center">
 
-# Ashutosh Tiwari
-
-**CEO · Digital Entrepreneur · Product Builder**
-
-*Building digital products that solve real-world problems.*
+![Ashutosh Tiwari — CEO · Digital Entrepreneur · Product Builder. Building digital products that solve real-world problems.](banner.svg)
 
 [ForexCitySignal](https://www.forexcitysignal.com) · [GitHub](https://github.com/imashutosh66)
 
