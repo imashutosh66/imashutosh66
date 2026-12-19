@@ -1,16 +1,47 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**imashutosh66/imashutosh66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ashutosh Tiwari
 
-Here are some ideas to get you started:
+**CEO · Digital Entrepreneur · Product Builder**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Building digital products that solve real-world problems.*
+
+[ForexCitySignal](https://www.forexcitysignal.com) · [GitHub](https://github.com/imashutosh66)
+
+</div>
+
+---
+
+## About Me
+
+I'm Ashutosh Tiwari, CEO of ForexCitySignal, passionate about digital entrepreneurship, SaaS products, automation and AI-assisted development.
+
+My focus is on transforming practical business ideas into scalable digital solutions.
+
+## Projects & Initiatives
+
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| **[ForexCitySignal](https://www.forexcitysignal.com)** | Forex-focused digital platform | 🟢 Live |
+| **Trading Automation Dashboard** | Trading records, analytics and Telegram integrations | 🔵 In development |
+| **Technical Service Management SaaS** | Industrial service management and digital reporting | ⚪ Concept |
+
+## Tools & Technologies
+
+`GitHub` · `Wix` · `Wix Headless` · `AI Development` · `Telegram API` · `TradingView` · `Automation`
+
+## Areas of Interest
+
+- SaaS & web applications
+- AI-powered business solutions
+- Workflow automation
+- Digital marketing & sales funnels
+- Financial technology
+
+---
+
+<div align="center">
+
+[ForexCitySignal](https://www.forexcitysignal.com) · [GitHub](https://github.com/imashutosh66)
+
+</div>
