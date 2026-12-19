@@ -1,35 +1,19 @@
-<div align="center">
+<img width="100%" src="identity.svg" alt="Ashutosh Tiwari — CEO at ForexCitySignal and product builder working on SaaS, fintech and workflow automation">
 
-![Ashutosh Tiwari — CEO, digital entrepreneur and product builder. Original ASCII-style terminal profile.](terminal-profile.svg)
+I build tools for tasks people repeat every day, from logging paper trades to writing field service reports.
 
-[ForexCitySignal](https://www.forexcitysignal.com) · [GitHub](https://github.com/imashutosh66)
+### Selected projects
 
-</div>
+| Project | What it does | Status |
+| :--- | :--- | :--- |
+| **[ForexCitySignal ↗](https://www.forexcitysignal.com)** | A forex platform with free and VIP membership options. | 🟢 Live |
+| **Trading Automation Dashboard** | Tracks paper trades, reviews performance and tests Telegram updates. | 🔵 In development |
+| **Technical Service Management** | A proposed workspace for documenting site visits, trials and follow-ups. | ⚪ Concept |
 
-```text
-ashutosh@github:~$ ls ~/projects
+### Tools & integrations
 
-├── ForexCitySignal                  [ LIVE ]
-│   Forex-focused digital platform
-│
-├── Trading Automation Dashboard     [ IN DEVELOPMENT ]
-│   Trading records, analytics & Telegram integrations
-│
-└── Technical Service Management     [ CONCEPT ]
-    Industrial service management & digital reporting
-```
+`GitHub`  `Wix Headless`  `Telegram API`  `TradingView`
 
-```text
-ashutosh@github:~$ cat interests.txt
+---
 
-  SaaS & web applications
-  AI-assisted product development
-  Business workflow automation
-  Digital marketing & sales funnels
-  Financial technology
-```
-
-I'm Ashutosh Tiwari, CEO of ForexCitySignal. I focus on turning practical business ideas into scalable digital products.
-
-> GitHub activity is reflected in the native contribution graph below. Private contributions are displayed only as anonymized counts.
-
+**[ForexCitySignal](https://www.forexcitysignal.com)** &nbsp; · &nbsp; [X](https://x.com/imashutosh66) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/imashutosh66/)
